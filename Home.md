@@ -10,7 +10,7 @@ During this ICP I learned about Exploratory data analysis and how to visualise d
 ### Design/ Implementation with Screen shots of code and Data analysis tasks
 ## Removal of stop words
 ![Analysis 1](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a1.png)
-We see that stopwords have been removed from the list and the overall count has decreased. 
+# We see that stopwords have been removed from the list and the overall count has decreased. 
 
 ## POS tagging and distribution of tagged words histogram
 ![Analysis 2](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a2.png)
