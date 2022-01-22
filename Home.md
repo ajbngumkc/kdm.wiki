@@ -17,4 +17,4 @@ We see that stopwords have been removed from the list and the overall count has 
 ![Analysis 2 bar chart](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a21.png)!
 
 ## Using Named entity recognition
-[Analysis 3](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a3.png)
+![Analysis 3](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a3.png)
