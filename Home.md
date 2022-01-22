@@ -9,3 +9,6 @@ During this ICP I learned about Exploratory data analysis and how to visualise d
 
 ## Design/ Implementation with Screen shots of code and Data analysis tasks
 
+![Analysis 1](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a1.png)
+![Analysis 2](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a2.png)
+![Analysis 2 bar chart](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a21.png)![Analysis 3](https://github.com/ajbngumkc/kdm/blob/main/screenshots/a3.png)
